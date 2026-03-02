@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desconto | Madeira e Cia Ltda</title>
+
+  <!-- W3CSS -->
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+
+<body style="background-color:#111111; "class="w3-display-container fundo">
+  <style>
+    .fundo {
+      background-image: url("https://i.ibb.co/YBSyR4rs/Madeira-e-Cia-Ltda.jpg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+  </style>
+
+  <!-- Título -->
+  <h1 class="w3-center" style="color: white; margin-top: 40px;">
+    Dados para Efetuação do pagamento
+  </h1>
+
+  <!-- Formulário -->
+  <form
+    method="POST"
+    action="Desconto.php"
+    class="w3-card w3-white w3-round-large w3-padding"
+    style="max-width: 400px; margin: 30px auto;"
+  >
+<!--Requisitos do formulario-->
+    <p>
+      Nome Completo:
+      <input class="w3-input w3-padding-16" type="text" name="nome" placeholder="Nome completo" required>
+    </p>
+
+    <p>
+      Valor da Compra:
+      <input class="w3-input w3-padding-16" type="number" name="valor" placeholder="Ex: 1440.00" required>
+    </p>
+
+    <p>
+      Forma de pagamento:
+      <input class="w3-input w3-padding-16" type="text" name="pag" placeholder="Ex: deposito, cartaoCredito, boleto" required>
+    </p>
+
+<!--Botão Post--> 
+    <p>
+      <button type="submit" format="POST" class="w3-button w3-black w3-block w3-round">
+        Enviar
+      </button>
+    </p>
+    <p>
+      
+
+</body>
+</html>
